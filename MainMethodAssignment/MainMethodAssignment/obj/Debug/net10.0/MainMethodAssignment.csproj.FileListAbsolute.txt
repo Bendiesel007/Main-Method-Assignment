@@ -1,0 +1,16 @@
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\bin\Debug\net10.0\MainMethodAssignment.exe
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\bin\Debug\net10.0\MainMethodAssignment.deps.json
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\bin\Debug\net10.0\MainMethodAssignment.runtimeconfig.json
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\bin\Debug\net10.0\MainMethodAssignment.runtimeconfig.dev.json
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\bin\Debug\net10.0\MainMethodAssignment.dll
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\bin\Debug\net10.0\MainMethodAssignment.pdb
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\obj\Debug\net10.0\MainMethodAssignment.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\obj\Debug\net10.0\MainMethodAssignment.AssemblyInfoInputs.cache
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\obj\Debug\net10.0\MainMethodAssignment.AssemblyInfo.cs
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\obj\Debug\net10.0\MainMethodAssignment.csproj.CoreCompileInputs.cache
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\obj\Debug\net10.0\MainMethodAssignment.dll
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\obj\Debug\net10.0\refint\MainMethodAssignment.dll
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\obj\Debug\net10.0\MainMethodAssignment.pdb
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\obj\Debug\net10.0\MainMethodAssignment.genruntimeconfig.cache
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\obj\Debug\net10.0\ref\MainMethodAssignment.dll
+C:\Users\BEN\Desktop\MainMethodAssignment\MainMethodAssignment\MainMethodAssignment\obj\Debug\net10.0\MainMeth.D9F35948.Up2Date
